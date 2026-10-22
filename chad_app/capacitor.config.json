@@ -1,0 +1,2 @@
+{"appId":"com.chad.contacts","appName":"My CHAD","webDir":"www",
+ "plugins":{"GoogleAuth":{"scopes":["profile","email","https://www.googleapis.com/auth/drive.appdata"],"serverClientId":"407739960644-dmaoek41p5h3ta9l9b1snsbmb6avr9q0.apps.googleusercontent.com","forceCodeForRefreshToken":false}}}
